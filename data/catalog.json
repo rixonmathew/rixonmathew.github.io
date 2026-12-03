@@ -88,6 +88,10 @@
     "summary": "Archived: 2024 Java egress API gateway design. Revive thread \"gateway\" was declined on 2026-09-23; kept read-only.",
     "readme_sha": "1194a8589cfd20e2da0bb1f9e11f2606ae078b35"
   },
+  "ergo-bedrock-tryouts": {
+    "category": "AI & agents",
+    "readme_sha": "928f34fbf28940ff94ef27b597246a31a66eca76"
+  },
   "gcp-emulator": {
     "category": "Infra & ops",
     "readme_sha": "6db1b45454c00b9b7d63a600254612249f909c11"
