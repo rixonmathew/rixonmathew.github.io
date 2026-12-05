@@ -1,7 +1,24 @@
 {
   "owner": "rixonmathew",
-  "generated_at": "2026-12-04T14:56:51+00:00",
+  "generated_at": "2026-12-05T15:42:59+00:00",
   "repos": [
+    {
+      "name": "ai-prism",
+      "url": "https://github.com/rixonmathew/ai-prism",
+      "private": true,
+      "fork": false,
+      "language": "HTML",
+      "topics": [],
+      "homepage": null,
+      "summary": "AI Prism breaks down the complex AI landscape into a clear, assessable spectrum. An educational guide and independent directory mapping out every layer of the modern AI stack and its tools.",
+      "category": "Sites & writing",
+      "status": "active",
+      "created_at": "2026-07-25T04:56:14Z",
+      "pushed_at": "2026-12-05T12:38:14Z",
+      "last_commit": {
+        "date": "2026-12-05T12:38:13Z"
+      }
+    },
     {
       "name": "rixonmathew.com",
       "url": "https://github.com/rixonmathew/rixonmathew.com",
@@ -17,23 +34,6 @@
       "pushed_at": "2026-12-04T08:39:50Z",
       "last_commit": {
         "date": "2026-12-04T05:44:21Z"
-      }
-    },
-    {
-      "name": "ai-prism",
-      "url": "https://github.com/rixonmathew/ai-prism",
-      "private": true,
-      "fork": false,
-      "language": "HTML",
-      "topics": [],
-      "homepage": null,
-      "summary": "AI Prism breaks down the complex AI landscape into a clear, assessable spectrum. An educational guide and independent directory mapping out every layer of the modern AI stack and its tools.",
-      "category": "Sites & writing",
-      "status": "active",
-      "created_at": "2026-07-25T04:56:14Z",
-      "pushed_at": "2026-12-04T05:57:12Z",
-      "last_commit": {
-        "date": "2026-12-04T05:57:07Z"
       }
     },
     {
@@ -199,7 +199,7 @@
       "homepage": null,
       "summary": "LiteLLM Enterprise Gateway Prototype for multi-provider routing (OpenRouter, Anthropic, OpenAI, Gemini, Bedrock) with Claude Code, Codex, and OpenHands",
       "category": "AI & agents",
-      "status": "active",
+      "status": "cooling",
       "created_at": "2026-11-03T16:49:36Z",
       "pushed_at": "2026-11-04T02:16:23Z",
       "last_commit": {
