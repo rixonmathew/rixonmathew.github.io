@@ -26,8 +26,8 @@
     "written_description": "Apache DataFusion deep dive with working POCs in Rust, Python and Java, plus DataFusion vs DuckDB query benchmarks."
   },
   "apple-developer-ideas": {
-    "category": "Apps",
-    "readme_sha": "585a228851c722e75a7b7c2088900fdcb7b5a55c"
+    "category": "Other",
+    "readme_sha": "ce9d8822a6f717d6f1df09cd5afe5e98c8aea63b"
   },
   "arrow-flight-client": {
     "category": "Data platforms",

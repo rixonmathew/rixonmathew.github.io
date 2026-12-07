@@ -1,6 +1,6 @@
 {
   "owner": "rixonmathew",
-  "generated_at": "2026-12-06T15:44:15+00:00",
+  "generated_at": "2026-12-07T19:45:18+00:00",
   "repos": [
     {
       "name": "ai-prism",
@@ -14,9 +14,26 @@
       "category": "Sites & writing",
       "status": "active",
       "created_at": "2026-07-25T04:56:14Z",
-      "pushed_at": "2026-12-06T12:37:45Z",
+      "pushed_at": "2026-12-07T14:15:00Z",
       "last_commit": {
-        "date": "2026-12-06T12:37:44Z"
+        "date": "2026-12-07T14:14:59Z"
+      }
+    },
+    {
+      "name": "apple-developer-ideas",
+      "url": "https://github.com/rixonmathew/apple-developer-ideas",
+      "private": true,
+      "fork": false,
+      "language": null,
+      "topics": [],
+      "homepage": null,
+      "summary": "Portfolio plan: 12+ App Store apps live by Dec 2027",
+      "category": "Other",
+      "status": "active",
+      "created_at": "2026-10-10T01:48:58Z",
+      "pushed_at": "2026-12-07T03:35:31Z",
+      "last_commit": {
+        "date": "2026-12-07T03:35:28Z"
       }
     },
     {
@@ -397,23 +414,6 @@
       }
     },
     {
-      "name": "apple-developer-ideas",
-      "url": "https://github.com/rixonmathew/apple-developer-ideas",
-      "private": true,
-      "fork": false,
-      "language": null,
-      "topics": [],
-      "homepage": null,
-      "summary": "Portfolio plan: 12+ App Store apps live by Dec 2027",
-      "category": "Apps",
-      "status": "cooling",
-      "created_at": "2026-10-10T01:48:58Z",
-      "pushed_at": "2026-10-10T03:40:38Z",
-      "last_commit": {
-        "date": "2026-10-10T03:40:35Z"
-      }
-    },
-    {
       "name": "project-samson",
       "url": "https://github.com/rixonmathew/project-samson",
       "private": true,
@@ -754,7 +754,7 @@
       "homepage": null,
       "summary": "Always Free workloads on Oracle Cloud, and a watchdog that keeps the Autonomous Database from being stopped or reclaimed",
       "category": "Infra & ops",
-      "status": "cooling",
+      "status": "dormant",
       "created_at": "2026-09-07T11:53:00Z",
       "pushed_at": "2026-09-07T12:38:10Z",
       "last_commit": {
