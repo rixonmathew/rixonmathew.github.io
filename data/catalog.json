@@ -96,6 +96,10 @@
     "category": "Infra & ops",
     "readme_sha": "6db1b45454c00b9b7d63a600254612249f909c11"
   },
+  "github-sync": {
+    "category": "Infra & ops",
+    "readme_sha": "3921f274652e10ee8074da97baa1c504054321dd"
+  },
   "graphify-tryouts": {
     "category": "AI & agents",
     "readme_sha": "04281014ad5164cd0652b796df24c08f890e4555"
