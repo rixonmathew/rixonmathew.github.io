@@ -193,6 +193,9 @@
     "readme_sha": null,
     "written_description": "Project Samson: clean-start Go platform for governed, enterprise-grade agent execution, with an AWS Fargate pilot deployment."
   },
+  "rattle": {
+    "readme_sha": "5577fa036f0353fc485451c99d62ad8ed332d6de"
+  },
   "rix-harness": {
     "category": "AI & agents",
     "readme_sha": "2094ec003c5691de5717c2e8fbe1e3f3bd922038"
