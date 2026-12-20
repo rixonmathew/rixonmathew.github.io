@@ -210,9 +210,9 @@
   },
   "rixp330_services": {
     "category": "Infra & ops",
-    "summary": "Shell-based lifecycle manager (svcctl) that installs, configures, upgrades and validates native systemd data services like Trino, Flink, Spark, Kafka and MinIO on local VMs.",
-    "readme_sha": "52a1c527980a783189681129121362747638c2cc",
-    "written_description": "Shell-based lifecycle manager (svcctl) that installs, configures, upgrades and validates native systemd data services like Trino, Flink, Spark, Kafka and MinIO on local VMs."
+    "summary": "Bash lifecycle tool (svcctl) that installs, configures, upgrades and validates native systemd data services like Trino, Flink, Spark, Kafka and MinIO on local machines.",
+    "readme_sha": "a038a7bea90db4d35842a7478c2ee35d5957ebf0",
+    "written_description": "Bash lifecycle tool (svcctl) that installs, configures, upgrades and validates native systemd data services like Trino, Flink, Spark, Kafka and MinIO on local machines."
   },
   "runecast": {
     "category": "AI & agents",
