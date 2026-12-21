@@ -121,7 +121,7 @@
   },
   "k8s-cluster": {
     "category": "Infra & ops",
-    "readme_sha": "62e625e0d5c50bdbeb2ec46036e765ebd5bfb08b"
+    "readme_sha": "d14cb71fcebcff5c23e1a03d0a2247a4da0ec776"
   },
   "kafka-supervisor": {
     "category": "Data platforms",
