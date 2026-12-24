@@ -1,7 +1,24 @@
 {
   "owner": "rixonmathew",
-  "generated_at": "2026-12-23T13:55:55+00:00",
+  "generated_at": "2026-12-24T13:59:15+00:00",
   "repos": [
+    {
+      "name": "rixonmathew.com",
+      "url": "https://github.com/rixonmathew/rixonmathew.com",
+      "private": true,
+      "fork": false,
+      "language": "MDX",
+      "topics": [],
+      "homepage": null,
+      "summary": "Personal site — distributed data platforms, AI engineering, computer science, music as computation. Astro, deployed to Cloudflare.",
+      "category": "Sites & writing",
+      "status": "active",
+      "created_at": "2026-09-05T14:52:02Z",
+      "pushed_at": "2026-12-24T08:32:55Z",
+      "last_commit": {
+        "date": "2026-12-06T04:30:03Z"
+      }
+    },
     {
       "name": "ai-prism",
       "url": "https://github.com/rixonmathew/ai-prism",
@@ -17,23 +34,6 @@
       "pushed_at": "2026-12-23T10:55:37Z",
       "last_commit": {
         "date": "2026-12-23T10:55:36Z"
-      }
-    },
-    {
-      "name": "rixonmathew.com",
-      "url": "https://github.com/rixonmathew/rixonmathew.com",
-      "private": true,
-      "fork": false,
-      "language": "MDX",
-      "topics": [],
-      "homepage": null,
-      "summary": "Personal site — distributed data platforms, AI engineering, computer science, music as computation. Astro, deployed to Cloudflare.",
-      "category": "Sites & writing",
-      "status": "active",
-      "created_at": "2026-09-05T14:52:02Z",
-      "pushed_at": "2026-12-23T08:33:02Z",
-      "last_commit": {
-        "date": "2026-12-06T04:30:03Z"
       }
     },
     {
@@ -529,7 +529,7 @@
       "homepage": null,
       "summary": "Guide comparing agent orchestration frameworks: a LangGraph deep dive plus evaluations of PydanticAI, CrewAI and AutoGen (AG2).",
       "category": "AI & agents",
-      "status": "cooling",
+      "status": "dormant",
       "created_at": "2026-09-24T13:24:50Z",
       "pushed_at": "2026-09-24T13:24:56Z",
       "last_commit": {
@@ -547,7 +547,7 @@
       "homepage": null,
       "summary": "Apache DataFusion deep dive with working POCs in Rust, Python and Java, plus DataFusion vs DuckDB query benchmarks.",
       "category": "Data platforms",
-      "status": "cooling",
+      "status": "dormant",
       "created_at": "2026-09-24T11:29:40Z",
       "pushed_at": "2026-09-24T11:34:18Z",
       "last_commit": {
@@ -565,7 +565,7 @@
       "homepage": null,
       "summary": "POC: governed, versioned knowledge bases and a knowledge graph under agent entitlements, with an auditable per-request authorization gate (FND-0026)",
       "category": "AI & agents",
-      "status": "cooling",
+      "status": "dormant",
       "created_at": "2026-09-16T08:18:47Z",
       "pushed_at": "2026-09-23T14:16:25Z",
       "last_commit": {
