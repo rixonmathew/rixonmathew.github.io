@@ -1,7 +1,24 @@
 {
   "owner": "rixonmathew",
-  "generated_at": "2026-12-24T13:59:15+00:00",
+  "generated_at": "2026-12-25T13:56:33+00:00",
   "repos": [
+    {
+      "name": "ai-prism",
+      "url": "https://github.com/rixonmathew/ai-prism",
+      "private": true,
+      "fork": false,
+      "language": "HTML",
+      "topics": [],
+      "homepage": null,
+      "summary": "AI Prism breaks down the complex AI landscape into a clear, assessable spectrum. An educational guide and independent directory mapping out every layer of the modern AI stack and its tools.",
+      "category": "Sites & writing",
+      "status": "active",
+      "created_at": "2026-07-25T04:56:14Z",
+      "pushed_at": "2026-12-25T11:06:44Z",
+      "last_commit": {
+        "date": "2026-12-25T11:06:43Z"
+      }
+    },
     {
       "name": "rixonmathew.com",
       "url": "https://github.com/rixonmathew/rixonmathew.com",
@@ -17,23 +34,6 @@
       "pushed_at": "2026-12-24T08:32:55Z",
       "last_commit": {
         "date": "2026-12-06T04:30:03Z"
-      }
-    },
-    {
-      "name": "ai-prism",
-      "url": "https://github.com/rixonmathew/ai-prism",
-      "private": true,
-      "fork": false,
-      "language": "HTML",
-      "topics": [],
-      "homepage": null,
-      "summary": "AI Prism breaks down the complex AI landscape into a clear, assessable spectrum. An educational guide and independent directory mapping out every layer of the modern AI stack and its tools.",
-      "category": "Sites & writing",
-      "status": "active",
-      "created_at": "2026-07-25T04:56:14Z",
-      "pushed_at": "2026-12-23T10:55:37Z",
-      "last_commit": {
-        "date": "2026-12-23T10:55:36Z"
       }
     },
     {
