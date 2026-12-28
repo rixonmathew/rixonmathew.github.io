@@ -1,6 +1,6 @@
 {
   "owner": "rixonmathew",
-  "generated_at": "2026-12-27T13:27:42+00:00",
+  "generated_at": "2026-12-28T16:49:56+00:00",
   "repos": [
     {
       "name": "ai-prism",
@@ -14,9 +14,9 @@
       "category": "Sites & writing",
       "status": "active",
       "created_at": "2026-07-25T04:56:14Z",
-      "pushed_at": "2026-12-27T10:46:38Z",
+      "pushed_at": "2026-12-28T12:26:16Z",
       "last_commit": {
-        "date": "2026-12-27T10:46:37Z"
+        "date": "2026-12-28T12:26:14Z"
       }
     },
     {
@@ -31,7 +31,7 @@
       "category": "Sites & writing",
       "status": "active",
       "created_at": "2026-09-05T14:52:02Z",
-      "pushed_at": "2026-12-26T08:33:34Z",
+      "pushed_at": "2026-12-28T08:33:16Z",
       "last_commit": {
         "date": "2026-12-06T04:30:03Z"
       }
@@ -186,7 +186,7 @@
       "homepage": null,
       "summary": "Personal unified native Rust desktop app and CLI for Claude, Codex, AntiGravity, OMP, and LLM gateways",
       "category": "AI & agents",
-      "status": "active",
+      "status": "cooling",
       "created_at": "2026-11-24T14:46:06Z",
       "pushed_at": "2026-11-26T13:34:59Z",
       "last_commit": {
